@@ -142,7 +142,7 @@ The following calculations were verified manually using one campaign from the sa
 The manually calculated results match the KPI formulas used by Pandas in the application.
 
 ## 17. GitHub Repository
-GitHub link: https://github.com/gulzx27/Marketing-Campaign-Reporter
+GitHub link: https://github.com/gulzx27/github-template-kit---44110222-/tree/main
 
 ## 18. Future Improvements
 - Add more campaign performance charts.
